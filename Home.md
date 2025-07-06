@@ -26,7 +26,7 @@ The SOMMAS is a powerful foundation that can be extended in many ways:
 
 ## Getting Started
 
-To get a local copy of the project up and running, please follow the comprehensive tutorials in the project's main **[README.md](README.md)** file.
+To get a local copy of the project up and running, please follow the comprehensive tutorials in the project's main **[README.md](https://github.com/edsponsler/sommas/blob/main/README.md)** file.
 
 ## Core Document
 
